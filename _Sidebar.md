@@ -1,5 +1,3 @@
-# Wiki Navigation
-
 ### ✨ 공통
 - [멤버 소개](https://abrupt-feta-9a9.notion.site/12d9ff1b21c3800d91f1cb0cc8150d9f?pvs=4)
 - [그라운드 룰](https://abrupt-feta-9a9.notion.site/12a9ff1b21c3807ca2b8e308178e5c2f?pvs=4)
