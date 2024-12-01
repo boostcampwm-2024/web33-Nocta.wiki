@@ -15,9 +15,11 @@
 [DB 스키마](https://github.com/boostcampwm-2024/web33-Nocta/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
 
 ## 🛠 개발
-[개발 위키](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f2a490deae65256639?pvs=4)
+[개발 위키](https://www.notion.so/12a9ff1b21c3802b800ce5f81e95df24?v=38d33a36185048fc992ba73d9da48eca&pvs=4)
 
 [아티클](https://www.notion.so/12a9ff1b21c3802b800ce5f81e95df24?v=12b9ff1b21c3804e83f2000cfe59afad&pvs=4)
+
+[트러블슈팅](https://www.notion.so/12a9ff1b21c3802b800ce5f81e95df24?v=12d9ff1b21c3805d84e7000c031bc94f&pvs=4)
 
 [API 명세서](https://abrupt-feta-9a9.notion.site/API-12a9ff1b21c38056a840cc58d344053e?pvs=4)
 
