@@ -57,7 +57,15 @@
 [3차 팀 멘토링](https://abrupt-feta-9a9.notion.site/3-0b6cf576f8ea41af9fb390853f738a08?pvs=4)
 
 ## ✈️ 회고록
-[회고록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380959d92e485fcc94f8a?pvs=4)
+[1주차 회고록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
+[2주차 회고록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
+[3주차 회고록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/3%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
+[4주차 회고록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/4%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
+[5주차 회고록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ## 🎤 발표
 [발표 자료](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38047a5c6c09460d725e5?pvs=4)
