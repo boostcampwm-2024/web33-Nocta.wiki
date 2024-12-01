@@ -23,12 +23,16 @@
 
 [API 명세서](https://abrupt-feta-9a9.notion.site/API-12a9ff1b21c38056a840cc58d344053e?pvs=4)
 
-## ✍️ 회의록
-[회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f6a4cefd5a99e415f0?pvs=4)
+## ✍️ 프로젝트 회의록
+[1차 회의록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/1%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-[스크럼 회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38087848fcd2d37445005?pvs=4)
+[2차 회의록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/2%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
-[스프린트 회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380ac876cdd60332f5826?pvs=4)
+[3차 회의록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/3%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+[4차 회의록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/4%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+[5차 회의록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/5%EC%B0%A8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%A3%BC%EC%A0%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 🧩 멘토링
 [멘토링 일지](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380b3993edcda5fb35548?pvs=4)
