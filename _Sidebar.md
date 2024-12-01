@@ -50,9 +50,13 @@
 [스크럼 회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38087848fcd2d37445005?pvs=4)
 
 ## 🧩 멘토링
-[멘토링 일지](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380b3993edcda5fb35548?pvs=4)
+[1차 팀 멘토링](https://abrupt-feta-9a9.notion.site/1-253ff2098c154871ada1c87a5f3812ec?pvs=4)
 
-## ✈️ 회고
+[2차 팀 멘토링](https://abrupt-feta-9a9.notion.site/2-fd5f88953e9540fb9056ccd3a0a89bcc?pvs=4)
+
+[3차 팀 멘토링](https://abrupt-feta-9a9.notion.site/3-0b6cf576f8ea41af9fb390853f738a08?pvs=4)
+
+## ✈️ 회고록
 [회고록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380959d92e485fcc94f8a?pvs=4)
 
 ## 🎤 발표
