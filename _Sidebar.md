@@ -9,8 +9,6 @@
 
 ### 🛠 개발
 - [개발 위키](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f2a490deae65256639?pvs=4)
-- [프론트엔드](https://abrupt-feta-9a9.notion.site/12a9ff1b21c3809d84cccf616c8ba14a?pvs=4)
-- [백엔드](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380aa9f76fb4ce54db64f?pvs=4)
 - [API 명세서](https://abrupt-feta-9a9.notion.site/API-12a9ff1b21c38056a840cc58d344053e?pvs=4)
 
 ### ✍️ 회의록
