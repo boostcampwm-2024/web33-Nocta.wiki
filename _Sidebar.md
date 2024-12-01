@@ -68,5 +68,13 @@
 [5주차 회고록](https://github.com/boostcampwm-2024/web33-Nocta/wiki/5%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
 ## 🎤 발표
-[발표 자료](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38047a5c6c09460d725e5?pvs=4)
+[1차 발표 자료](https://abrupt-feta-9a9.notion.site/1-12a9ff1b21c380eebae2c7665ad84245?pvs=4)
+
+[2차 발표 자료](https://abrupt-feta-9a9.notion.site/2-05a6944230fe440eaf797754b19e8d7c?pvs=4)
+
+[3차 발표 자료](https://abrupt-feta-9a9.notion.site/3-0d2e6e266b384f79928fa81c7016dc50?pvs=4)
+
+[4차 발표 자료](https://abrupt-feta-9a9.notion.site/4-3880e3b855774e2282a328cf5617ce5c?pvs=4)
+
+[5차 발표 자료](https://www.miricanvas.com/ko/v/13yzoti)
 <br/>
