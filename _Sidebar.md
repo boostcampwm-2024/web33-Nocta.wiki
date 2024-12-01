@@ -17,6 +17,8 @@
 ## 🛠 개발
 [개발 위키](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f2a490deae65256639?pvs=4)
 
+[아티클](https://www.notion.so/12a9ff1b21c3802b800ce5f81e95df24?v=12b9ff1b21c3804e83f2000cfe59afad&pvs=4)
+
 [API 명세서](https://abrupt-feta-9a9.notion.site/API-12a9ff1b21c38056a840cc58d344053e?pvs=4)
 
 ## ✍️ 회의록
