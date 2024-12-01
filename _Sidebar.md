@@ -46,6 +46,9 @@
 
 [5주차](https://github.com/boostcampwm-2024/web33-Nocta/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
+## 🌻 스크럼 회의록
+[스크럼 회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38087848fcd2d37445005?pvs=4)
+
 ## 🧩 멘토링
 [멘토링 일지](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380b3993edcda5fb35548?pvs=4)
 
