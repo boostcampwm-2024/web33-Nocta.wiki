@@ -1,6 +1,6 @@
 ### ✨ 공통
 - [팀 소개](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
-- [컨벤션](https://abrupt-feta-9a9.notion.site/12a9ff1b21c3802281cae77d62a62d26?pvs=4)
+- [컨벤션](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [용어 사전](https://abrupt-feta-9a9.notion.site/12b9ff1b21c3806a8ab9e69d891c5a74?pvs=4)
 
 ### 🌱 기획
