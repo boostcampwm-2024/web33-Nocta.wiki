@@ -6,6 +6,7 @@
 ### 🌱 기획
 - [기획](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380b4b3bafc3af92b2a25?pvs=4)
 - [기획 명세서](https://abrupt-feta-9a9.notion.site/12b9ff1b21c380d2a79bcd873d5d6f18?pvs=4)
+- [프로토타입](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85)
 
 ### 🛠 개발
 - [개발 위키](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f2a490deae65256639?pvs=4)
