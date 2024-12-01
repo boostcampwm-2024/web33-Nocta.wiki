@@ -1,36 +1,29 @@
-### ✨ 공통
----
+## ✨ 공통
 - [팀 소개](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [컨벤션](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [용어 사전](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
 
-### 🌱 기획
----
+## 🌱 기획
 - [기획](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%EA%B8%B0%ED%9A%8D)
 - [기획 명세서](https://abrupt-feta-9a9.notion.site/12b9ff1b21c380d2a79bcd873d5d6f18?pvs=4)
 - [프로토타입](https://github.com/boostcampwm-2024/web33-Nocta/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85)
 - [DB 스키마](https://github.com/boostcampwm-2024/web33-Nocta/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
 
-### 🛠 개발
----
+## 🛠 개발
 - [개발 위키](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f2a490deae65256639?pvs=4)
 - [API 명세서](https://abrupt-feta-9a9.notion.site/API-12a9ff1b21c38056a840cc58d344053e?pvs=4)
 
-### ✍️ 회의록
----
+## ✍️ 회의록
 - [회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380f6a4cefd5a99e415f0?pvs=4)
 - [스크럼 회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38087848fcd2d37445005?pvs=4)
 - [스프린트 회의록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380ac876cdd60332f5826?pvs=4)
 
-### 🧩 멘토링
----
+## 🧩 멘토링
 - [멘토링 일지](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380b3993edcda5fb35548?pvs=4)
 
-### ✈️ 회고
----
+## ✈️ 회고
 - [회고록](https://abrupt-feta-9a9.notion.site/12a9ff1b21c380959d92e485fcc94f8a?pvs=4)
 
-### 🎤 발표
----
+## 🎤 발표
 - [발표 자료](https://abrupt-feta-9a9.notion.site/12a9ff1b21c38047a5c6c09460d725e5?pvs=4)
 <br/>
